@@ -1,0 +1,29 @@
+@charset "utf-8";
+body{
+margin:0;	
+	background-color: #2c3e4c;
+	color: #D9D7D7;
+	font-family: Arial,sans-serif;
+}
+nav{display: flex;
+	justify-content: center;
+	background: #1b2833;
+}
+nav a{color: white;
+text-decoration: none;
+padding: 10px;
+font-family:arial, sans-serif;
+	gap:20px;
+}
+.hero{
+	height: 430px;
+	padding: 30px;
+	background: url("imags/hero.jpeg") center/cover;
+}
+
+.hero h1{
+font-size: 64px;	
+	margin: 0;
+}
+
+
